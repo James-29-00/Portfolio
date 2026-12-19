@@ -597,9 +597,12 @@ nav small{letter-spacing:.06em}
 .feat .shot:hover:not(:has(.mcard.open)){transform:translateY(-5px);box-shadow:0 22px 48px rgba(20,17,13,.3)!important}
 .feat .shot video.pv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:inherit;opacity:0;transition:opacity .35s;pointer-events:none}
 .feat .shot.pvon video.pv{opacity:1}
+#skills,#experiences{content-visibility:auto;contain-intrinsic-size:auto 700px}
+main .card.feat.pos .shot.pvon .pos-shot{opacity:0;transition:opacity .35s}
 .btn.mag,.cta.mag{transition:background .2s,color .2s,translate .25s cubic-bezier(.2,.8,.2,1)}
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
-::view-transition-new(root){animation:vtReveal .6s cubic-bezier(.4,0,.2,1)}
+::view-transition-new(root){animation:vtReveal .5s cubic-bezier(.4,0,.2,1)}
+html.tsw *,html.tsw *::before,html.tsw *::after{transition:none!important}
 @keyframes vtReveal{from{clip-path:circle(0 at var(--vx,50%) var(--vy,50%))}to{clip-path:circle(150vmax at var(--vx,50%) var(--vy,50%))}}
 @media (prefers-reduced-motion:reduce){.feat .shot,.btn.mag,.cta.mag{transition:none}.feat .shot:hover{transform:none}}
 .hero h1 i{position:relative}
@@ -770,7 +773,7 @@ html body main .card.feat.pos .shot:not(:has(.mcard.open)){aspect-ratio:1280/628
  <div class="avatar" id="keyboard-holder"></div>
  <div>
   <div>Junior Full-Stack Web Developer</div>
-  <h1>From one idea to a living <i>system.</i></h1><p id="typer">POS systems, dashboards and movie discovery apps for small businesses.</p><p class="tag"><span class="dot"></span>Open for freelance · Calumpit, Bulacan · PHT (UTC+8)</p>
+  <h1>From one idea to a living <i>system.</i></h1><p id="typer">POS systems, dashboards and movie discovery apps for small businesses.</p><p class="tag"><span class="dot"></span>Open for freelance · Calumpit, Bulacan<span class="tz"> · PHT (UTC+8)</span></p>
   <div class="row"><a class="btn" href="#projects">Explore my work</a><a class="btn cv-btn" href="CV.pdf" download aria-label="Download CV (PDF)" title="Download CV (PDF)">Download CV</a>
    <div class="icons" data-icons></div></div>
   <p class="proof">Built: POS system · CineFind</p>
@@ -827,7 +830,7 @@ html body main .card.feat.pos .shot:not(:has(.mcard.open)){aspect-ratio:1280/628
    <div class="chips" style="margin:0 0 4px"><span class="chip">Full-Stack</span><span class="chip">POS Systems</span><span class="chip">Open to Freelance</span></div>
       <div class="row" style="margin-top:28px"><a class="btn cv-btn" href="CV.pdf" download aria-label="Download CV (PDF)">Download CV</a><div class="icons" data-icons></div></div>
   </div>
-  <div class="photos"><div class="flip" role="button" tabindex="0" aria-label="Flip photo"><div class="fi"><div class="ph"><svg class="phs" viewBox="0 0 100 133" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="currentColor" d="M38 62a12 12 0 1 1 24 0a12 12 0 1 1-24 0zM8 133C8 113 20 101 37 97C41 96 42 93 42 89L42 72L58 72L58 89C58 93 59 96 63 97C80 101 92 113 92 133z"/></svg><img class="real" src="images/about-photo.jpg" alt="Portrait of James Manio" onerror="this.style.display='none'"></div><div class="ph2"><svg class="phs" viewBox="0 0 100 133" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="currentColor" d="M38 62a12 12 0 1 1 24 0a12 12 0 1 1-24 0zM8 133C8 113 20 101 37 97C41 96 42 93 42 89L42 72L58 72L58 89C58 93 59 96 63 97C80 101 92 113 92 133z"/></svg><img src="images/about-photo.jpg" alt="" onerror="this.style.display='none'"></div></div><span class="fh" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg><em>Flip</em></span></div></div>
+  <div class="photos"><div class="flip" role="button" tabindex="0" aria-label="Flip photo"><div class="fi"><div class="ph"><svg class="phs" viewBox="0 0 100 133" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="currentColor" d="M38 62a12 12 0 1 1 24 0a12 12 0 1 1-24 0zM8 133C8 113 20 101 37 97C41 96 42 93 42 89L42 72L58 72L58 89C58 93 59 96 63 97C80 101 92 113 92 133z"/></svg><img class="real" src="images/about-photo.jpg" alt="Portrait of James Manio" onerror="this.style.display='none'"></div><div class="ph2"><svg class="phs" viewBox="0 0 100 133" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="currentColor" d="M38 62a12 12 0 1 1 24 0a12 12 0 1 1-24 0zM8 133C8 113 20 101 37 97C41 96 42 93 42 89L42 72L58 72L58 89C58 93 59 96 63 97C80 101 92 113 92 133z"/></svg><img src="images/about-anime.jpg" alt="" onerror="this.style.display='none'"></div></div><span class="fh" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg><em>Flip</em></span></div></div>
  </div>
 </section>
 
@@ -849,7 +852,7 @@ html body main .card.feat.pos .shot:not(:has(.mcard.open)){aspect-ratio:1280/628
  </div>
 </section>
 </main>
-<footer class="wrap">Created with ♥ by James G. Manio</footer>
+<footer class="wrap">© 2026 James G. Manio · Junior Full-Stack Web Developer</footer>
 
 <script>
 /* main.js */
@@ -873,11 +876,11 @@ document.getElementById('notes').innerHTML=N.map(function(n){return '<div class=
 var L=document.getElementById('links');
 document.getElementById('menu').onclick=function(){L.classList.toggle('open')};
 L.addEventListener('click',function(e){if(e.target.tagName==='A')L.classList.remove('open')});
-document.getElementById('theme').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');var n=d==='dark'?'light':'dark';var go=function(){r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}window.__keysTheme&&window.__keysTheme(n==='dark')};if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches){var b=this.getBoundingClientRect();r.style.setProperty('--vx',(b.left+b.width/2)+'px');r.style.setProperty('--vy',(b.top+b.height/2)+'px');document.startViewTransition(go)}else go()};
+document.getElementById('theme').onclick=function(){var r=document.documentElement,d=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');var n=d==='dark'?'light':'dark';var go=function(){r.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}window.__keysTheme&&window.__keysTheme(n==='dark')};if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches){var b=this.getBoundingClientRect();r.style.setProperty('--vx',(b.left+b.width/2)+'px');r.style.setProperty('--vy',(b.top+b.height/2)+'px');var vt=document.startViewTransition(function(){r.classList.add('tsw');go()});vt.finished.finally(function(){r.classList.remove('tsw')})}else go()};
 try{var s=localStorage.getItem('theme');if(s)document.documentElement.setAttribute('data-theme',s)}catch(e){}
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
 document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
-(function(){var st=[].slice.call(document.querySelectorAll('.tl>div'));if(!st.length)return;var box=st[0].parentNode,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;if(!reduce)box.classList.add('js');function f(){var mid=innerHeight*.5,b=null,bd=1e9,gap=parseFloat(getComputedStyle(box).rowGap)||0,dy=innerWidth<=768?27:28;st.forEach(function(s){var r=s.getBoundingClientRect(),d=Math.abs(r.top+40-mid);if(d<bd){bd=d;b=s}var y=r.top+dy,p=Math.max(0,Math.min(1,(mid-y)/(r.height+gap)));s.style.setProperty('--p',(p*100).toFixed(1)+'%');s.classList.toggle('done',y<=mid);if(r.top<innerHeight*.92)s.classList.add('rev')});st.forEach(function(s){s.classList.toggle('on',s===b)})}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f()})();
+(function(){var st=[].slice.call(document.querySelectorAll('.tl>div'));if(!st.length)return;var box=st[0].parentNode,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;if(!reduce)box.classList.add('js');function f(){var mid=innerHeight*.5,b=null,bd=1e9,gap=parseFloat(getComputedStyle(box).rowGap)||0,dy=innerWidth<=768?27:28;st.forEach(function(s){var r=s.getBoundingClientRect(),d=Math.abs(r.top+40-mid);if(d<bd){bd=d;b=s}var y=r.top+dy,p=Math.max(0,Math.min(1,(mid-y)/(r.height+gap)));s.style.setProperty('--p',(p*100).toFixed(1)+'%');s.classList.toggle('done',y<=mid);if(r.top<innerHeight*.92)s.classList.add('rev')});st.forEach(function(s){s.classList.toggle('on',s===b)})}var q=0,g=function(){q||(q=requestAnimationFrame(function(){q=0;f()}))};addEventListener('scroll',g,{passive:true});addEventListener('resize',g);f()})();
 (function(){var p=document.getElementById('typer');if(!p)return;var full=p.textContent;p.setAttribute('aria-label',full);
 if(window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 p.innerHTML='<span></span><span class="caret"></span>';var s=p.firstChild;s.textContent=full;var lh=parseFloat(getComputedStyle(p).lineHeight)||(p.offsetHeight/2);var fit=function(){};p.style.height=p.scrollHeight+'px';s.textContent='';
@@ -888,7 +891,7 @@ if(q[0]==='w'){i++;return setTimeout(step,q[1])}
 if(q[0]==='t'){if(j<q[1].length){cur+=q[1][j++];s.textContent=cur;fit();return setTimeout(step,r())}i++;j=0;return step()}
 if(q[0]==='b'){if(j<q[1]){cur=cur.slice(0,-1);s.textContent=cur;fit();j++;return setTimeout(step,35)}i++;j=0;return step()}}
 setTimeout(step,300)})();
-(function(){var a=[].slice.call(document.querySelectorAll('.links a'));function f(){var y=innerHeight*.35,c=null;a.forEach(function(l){var t=document.querySelector(l.getAttribute('href'));if(t&&t.getBoundingClientRect().top<=y)c=l});a.forEach(function(l){l.classList.toggle('act',l===c)})}addEventListener('scroll',f,{passive:true});f()})();
+(function(){var a=[].slice.call(document.querySelectorAll('.links a'));function f(){var y=innerHeight*.35,c=null;a.forEach(function(l){var t=document.querySelector(l.getAttribute('href'));if(t&&t.getBoundingClientRect().top<=y)c=l});a.forEach(function(l){l.classList.toggle('act',l===c)})}var q=0;addEventListener('scroll',function(){q||(q=requestAnimationFrame(function(){q=0;f()}))},{passive:true});f()})();
 (function(){var b=document.getElementById('ghchart');if(!b)return;
 var GH_WORKER='https://REPLACE-WITH-YOUR-WORKER.workers.dev';
 function fmt(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})}
@@ -1155,8 +1158,9 @@ window.KEYCAP_LOGOS={"perplexity":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgA
      tip.classList.add('on'); hd.classList.add('act');
   };
 
+  var kIk = 30, kLr = 0; ['pointermove', 'pointerdown', 'pointerup', 'pointerleave'].forEach(e => box.addEventListener(e, () => { kIk = 30; }));
   function size() {
-    const w = box.clientWidth, h = box.clientHeight; if (!w || !h) return;
+    kIk = 30; const w = box.clientWidth, h = box.clientHeight; if (!w || !h) return;
     if (!seen) { seen = 1; t0 = matchMedia('(prefers-reduced-motion: reduce)').matches ? -9 : 1e12; }
     R.setSize(w, h, false); cam.aspect = w / h;
     const d = Math.max(5, (matchMedia('(min-width:769px)').matches ? 8.4 : 6.6) / (2 * 0.1584 * (w / h))); cam.position.set(0, d * 0.766, d * 0.643);
@@ -1179,6 +1183,8 @@ window.KEYCAP_LOGOS={"perplexity":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgA
       u.h += ((k === hov && k !== down ? 1 : 0) - u.h) * 0.2 * Math.min(dt, 1.5);
       k.position.y = (a < 0 ? 2.2 : 2.2 * (1 - bounce(Math.min(1, a / 0.8)))) - 0.1 * u.p - 0.09 * wv(k, n);
       const wq = rp0 < 0 ? 0 : (n - rp0 - (((u.i % 5) + Math.floor(u.i / 5) * 0.6) * 0.1)) / 0.4; if (wq > 0 && wq < 1) { if (!u.ws) { u.ws = 1; tick(k, .5); } } else u.ws = 0; });;
+    var busy = down || pressed || hov || n - t0 < ks.length * 0.07 + 1.2 || (rp0 >= 0 && n - rp0 < 2) || ks.some(k => Math.abs(k.userData.v) > 0.001 || Math.abs(k.userData.p) > 0.001 || Math.abs(k.userData.h) > 0.001);
+    if (busy) kIk = 30; if (!busy && kIk-- <= 0 && n - kLr < 0.5) return; kLr = n;
     R.render(scene, cam); tipUpdate(n);
   })(0);
 })();
@@ -1394,5 +1400,29 @@ html body main #about .ph img.real{object-position:50% 18%}
 }
 </style>
 <script>(function(){var t=document.createElement('div');t.className='copy-toast';t.setAttribute('role','status');t.setAttribute('aria-live','polite');t.textContent='Email copied';document.body.appendChild(t);var h;function show(){t.classList.add('show');clearTimeout(h);h=setTimeout(function(){t.classList.remove('show')},2000)}function fb(x){var a=document.createElement('textarea');a.value=x;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();show()}document.addEventListener('click',function(e){var a=e.target.closest('a.ico[aria-label="Email"]');if(!a)return;e.preventDefault();var m=a.getAttribute('href').replace(/^mailto:/,'').split('?')[0];if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(m).then(show,function(){fb(m)})}else fb(m)})})();</script>
+<style>
+/* mobile spacing: tighter hero, no full-screen section gaps, shorter keycap box */
+@media (max-width:768px){
+html body main section#home.hero{min-height:0;align-content:start;padding-top:56px;padding-bottom:24px}
+html body main section[id]:not(.hero){min-height:0;padding-top:32px;padding-bottom:32px}
+html body main section#home.hero>#keyboard-holder{margin-top:74px!important;aspect-ratio:1/.8!important}
+html body main section#home.hero>#keyboard-holder .kc-head{bottom:calc(100% - 29px);margin-bottom:0}
+.hero .proof,.hero .tag .tz{display:none}
+nav #menu{margin-left:auto}
+html body nav{padding-left:24px;padding-right:24px}
+html body nav .links{left:24px;right:24px}
+html body main section#home.hero>#keyboard-holder .kc-tip,html body main section#home.hero>#keyboard-holder .kc-tip.on{left:50%!important;right:auto!important;top:-18px!important;bottom:auto!important;width:92%!important;min-height:0!important;text-align:center!important;transform:translateX(-50%)!important;font-size:13px!important;line-height:1.35!important;text-shadow:none!important}
+html body main section#home.hero>#keyboard-holder .kc-tip b{font-size:22px!important;margin-bottom:2px!important}
+html body main section#home.hero>#keyboard-holder .kc-head.act{transform:translateX(calc(-50% - 5px)) translateY(-10px)}
+.hero .tag .dot{animation:none}
+html body .ghc .gcf{position:sticky;left:0;box-sizing:border-box;width:100%;min-width:0;margin-left:0;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;padding-bottom:10px}
+html body main section#experiences{padding-left:14px;padding-right:14px}
+html body main section#skills .card{padding-bottom:14px}
+html body main #about .flip{max-width:290px;margin-left:auto;margin-right:auto}
+html body main #about .about .photos .ph:nth-child(1){max-width:100%;margin:0}html body main section#contact{padding-top:4px}
+html body footer.wrap{text-align:center}
+.clinks{text-wrap:balance}
+}
+</style>
 </body>
 </html>
