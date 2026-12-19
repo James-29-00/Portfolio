@@ -49,7 +49,7 @@ nav small{font-size:11px;color:var(--muted)}
 #menu{display:none;background:none;border:0;color:var(--text);cursor:pointer}
 #menu svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2}
 /* hero */
-.hero{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:center;min-height:70vh}
+.hero{display:grid;grid-template-columns:1fr 1.3fr;gap:48px;align-items:center;min-height:min(70vh,640px)}
 .avatar{position:relative;width:min(220px,60%);aspect-ratio:1;margin:auto}
 .avatar .ph{width:100%;height:100%;border-radius:22px;border:1px solid rgba(20,25,74,.14);box-shadow:var(--shadow)}
 .tri{position:absolute;width:0;height:0;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent var(--green);opacity:.7;animation:fl 5s ease-in-out infinite}
@@ -220,7 +220,7 @@ h2 i,#experiences h2 i{font-weight:700;font-style:normal;letter-spacing:inherit}
 .btn,.cta{text-transform:uppercase;letter-spacing:.06em;font-size:11px;font-weight:600}
 .caret{display:inline-block;width:2px;height:1.05em;background:var(--green);margin-left:2px;vertical-align:-.15em;animation:cb 1s steps(1) infinite}@keyframes cb{50%{opacity:0}}
 #theme{border:1px solid color-mix(in srgb,var(--text) 25%,transparent)}#theme svg{display:block;width:18px;height:18px}#theme .sun{display:none}:root[data-theme="dark"] #theme .moon{display:none}:root[data-theme="dark"] #theme .sun{display:block}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) #theme .moon{display:none}:root:not([data-theme="light"]) #theme .sun{display:block}}
-.hero{position:relative;min-height:max(380px,46svh);padding:120px 0 40px}
+.hero{position:relative;min-height:min(max(380px,46svh),600px);padding:120px 0 40px}
 .tri{opacity:1}
 .hero .tag{font-size:12px;color:color-mix(in srgb,var(--text) 80%,transparent)}
 section h2,#experiences h2,.about h2,.contact h2{font-family:'Playfair Display',serif;font-weight:600;text-transform:none;letter-spacing:0;font-size:clamp(28px,3.6vw,40px);line-height:1.15}
@@ -643,7 +643,7 @@ nav #theme.ico:hover{background:var(--text);color:var(--bg)}
 @media (min-width:1280px){body main.wrap,body footer.wrap,body nav .wrap{max-width:min(1440px,88vw)}}
 
 /* full-screen sections */
-@media (min-width:769px) and (min-height:600px){
+@media (min-width:769px) and (min-height:600px) and (orientation:landscape){
 main section[id]{min-height:calc(100svh - 70px);padding-top:24px;padding-bottom:24px}
 main section[id]:not(.hero){display:flex;flex-direction:column;justify-content:center}
 main section#home.hero{align-content:center}
@@ -655,7 +655,7 @@ main section#home.hero{align-content:center}
 main section#home.hero h1{font-size:clamp(44px,4.2vw,76px)}
 main section#home.hero #typer{font-size:clamp(18px,1.25vw,22px)}
 }
-@media (min-width:769px) and (min-height:600px){
+@media (min-width:769px) and (min-height:600px) and (orientation:landscape){
 main section#home.hero>.scroll-cue{display:flex;flex-direction:column;align-items:center;gap:4px;position:absolute;left:50%;bottom:20px;transform:translateX(-50%);font:600 12px Inter,system-ui,sans-serif;color:var(--muted)}
 }
 
@@ -705,7 +705,7 @@ main section#projects .card.feat .row{margin-top:12px}
   <!-- CSS and local JavaScript are bundled in this HTML. Images and resume stay external files. -->
 <style>
 #projects .row{flex-wrap:wrap}#projects .row .more-btn{margin:0 0 0 8px}
-@media (min-width:901px) and (min-height:700px){
+@media (min-width:901px) and (min-height:700px) and (orientation:landscape){
 html #projects{padding-top:40px!important}
 #projects h2{font-size:32px}
 #projects>.sub{margin:4px 0 14px}
@@ -919,10 +919,21 @@ function viaProxy(){return txt('https://corsproxy.io/?'+encodeURIComponent(GU)).
 (GH_WORKER.indexOf('REPLACE')<0?get(GH_WORKER).then(draw):Promise.resolve()).catch(function(){})})();
 (function(){document.querySelectorAll('section.fade:not(#experiences):not(.hero)').forEach(function(sec){var n=0;[].slice.call(sec.querySelectorAll('h2,.sub,.card,.ghc')).forEach(function(el){if(el.closest('.mcard'))return;el.classList.add('st');el.style.setProperty('--d',(Math.min(n++,6)*.09).toFixed(2)+'s')})})})();
 (function(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io2.unobserve(e.target);var el=e.target,t0=el.textContent.trim(),to=parseInt(t0.replace(/,/g,''),10);if(isNaN(to)||!/^[\d,]+$/.test(t0))return;var last=null,st=performance.now(),D=1100;(function f(now){var p=Math.min(1,(now-st)/D),v=Math.round(to*(1-Math.pow(1-p,3)));if(last!==null&&el.textContent!==last)return;last=v.toLocaleString('en-US');el.textContent=last;if(p<1)requestAnimationFrame(f)})(st)})},{threshold:.6});document.querySelectorAll('.stat b').forEach(function(b){io2.observe(b)})})();
+(function(){var b=document.getElementById('ghchart');if(!b)return;
+function focusBusy(){var g=b.querySelector('.gcg');if(!g)return;if(b.scrollWidth<=b.clientWidth+4)return;
+var cs=g.children,n=cs.length,wk=Math.ceil(n/7),sc=[],w,i,m;
+for(w=0;w<wk;w++){var t=0;for(i=w*7;i<Math.min(n,w*7+7);i++){m=/\bl(\d)\b/.exec(cs[i].className);if(m)t+=+m[1]}sc.push(t)}
+var c0=cs[0].getBoundingClientRect(),c1=cs[Math.min(7,n-1)].getBoundingClientRect(),cw=(c1.left-c0.left)||15;
+var vis=Math.max(1,Math.floor((b.clientWidth-40)/cw));if(wk<=vis)return;
+var best=0,bs=-1,run=0;for(w=0;w<wk;w++){run+=sc[w];if(w>=vis)run-=sc[w-vis];if(w>=vis-1&&run>=bs){bs=run;best=w-vis+1}}
+var left=cs[best*7].getBoundingClientRect().left-b.getBoundingClientRect().left+b.scrollLeft;
+b.scrollLeft=Math.max(0,left-6)}
+if(!window.IntersectionObserver){focusBusy();return}
+var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){focusBusy();o.disconnect()}},{threshold:.05});o.observe(b)})();
 (function(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 document.querySelectorAll('.gcg').forEach(function(g){[].forEach.call(g.children,function(c,i){c.style.setProperty('--ci',(Math.floor(i/7)*.012).toFixed(3)+'s')})});
 document.querySelectorAll('#about .about>*,#contact .contact>*').forEach(function(el,i){if(el.classList.contains('st'))return;el.classList.add('st');el.style.setProperty('--d',(i%4*.12).toFixed(2)+'s')});
-var rv=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('rp',e.isIntersecting)})},{threshold:.25});
+var rv=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('rp',e.isIntersecting)})},{threshold:.05});
 document.querySelectorAll('.ghc').forEach(function(x){rv.observe(x)});
 var cn=new IntersectionObserver(function(es){es.forEach(function(e){var el=e.target;if(!e.isIntersecting)return;if(!el._seen){el._seen=1;return}var t=el.textContent.trim(),to=parseInt(t.replace(/,/g,''),10);if(isNaN(to)||!/^[\d,]+$/.test(t))return;var s0=performance.now();(function f(now){var p=Math.min(1,(now-s0)/1100);el.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString('en-US');if(p<1)requestAnimationFrame(f)})(s0)})},{threshold:.6});
 document.querySelectorAll('.stat b').forEach(function(b){cn.observe(b)})})();
@@ -1280,7 +1291,7 @@ html body main section#home.hero .tag{font-size:15px;font-weight:600;color:var(-
 #keyboard-holder .kc-head .kt{font-size:34px;font-weight:800}
 #keyboard-holder .kc-tip{text-wrap:balance}
 main section#home.hero .row .btn.cv-btn{text-decoration:none!important}
-@media (min-width:769px){main section#home.hero{padding-top:70px;padding-bottom:130px;min-height:calc(100svh - 24px);margin-bottom:40px}main section#home.hero>.scroll-cue{bottom:72px}#keyboard-holder .kc-head{margin-bottom:22px}#keyboard-holder{width:105%!important;margin-inline:0 -2%!important;transform:translate(clamp(0px,4.2vw,80px),22px) scale(1)!important}#keyboard-holder .kc-head small{color:color-mix(in srgb,var(--text) 82%,transparent);font-size:14px}}
+@media (min-width:769px){main section#home.hero{padding-top:70px;padding-bottom:130px;min-height:min(calc(100svh - 24px),760px);margin-bottom:40px}main section#home.hero>.scroll-cue{bottom:72px}#keyboard-holder .kc-head{margin-bottom:22px}#keyboard-holder{width:105%!important;margin-inline:0 -2%!important;transform:translate(clamp(0px,4.2vw,80px),22px) scale(1)!important}#keyboard-holder .kc-head small{color:color-mix(in srgb,var(--text) 82%,transparent);font-size:14px}}
 
 /* light mode: crisper SKILLS, lighter label extrusion, label closer to keys */
 :root[data-theme="light"] #keyboard-holder .kc-head .kt{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--text)!important;text-shadow:0 1px 0 rgba(0,0,0,.14)}
@@ -1366,7 +1377,7 @@ html body .navr .ico{border-radius:8px}
 html body main #about .row .btn.cv-btn{display:inline-flex;align-items:center;min-height:42px;padding:0 18px;background:transparent;color:var(--text);border:1px solid color-mix(in srgb,var(--text) 40%,transparent);text-decoration:none}
 html body main #about .row .btn.cv-btn:hover{background:var(--text);color:var(--bg)}
 /* about photo: portrait 3:4, lighter frame, flip hint (desktop only) */
-@media (min-width:769px){html body main #about{box-sizing:border-box;min-height:calc(100svh - 70px);display:flex;flex-direction:column;justify-content:center;padding-top:24px;padding-bottom:24px}}
+@media (min-width:769px){html body main #about{box-sizing:border-box;min-height:min(calc(100svh - 70px),760px);display:flex;flex-direction:column;justify-content:center;padding-top:24px;padding-bottom:24px}}
 html body main #about .flip .fh{display:none}
 @media (min-width:769px){html body main #about .about{grid-template-columns:minmax(0,1fr) 300px}html body main #about .flip{max-width:300px;padding:4px;border-color:color-mix(in srgb,var(--line) 65%,transparent);background:color-mix(in srgb,var(--card) 35%,var(--bg));box-shadow:0 1px 6px rgba(0,0,0,.05)}html body main #about .about .photos .ph:nth-child(1){max-width:100%;aspect-ratio:3/4}html body main #about .flip .fh{display:flex;align-items:center;gap:6px;position:absolute;right:14px;bottom:14px;z-index:3;height:28px;padding:0 11px 0 9px;border-radius:999px;background:color-mix(in srgb,var(--card) 90%,transparent);border:1px solid color-mix(in srgb,var(--line) 80%,transparent);color:color-mix(in srgb,var(--text) 85%,transparent);pointer-events:none;box-shadow:0 1px 4px rgba(0,0,0,.1)}html body main #about .flip .fh svg{width:14px;height:14px;flex:none}html body main #about .flip .fh em{font:600 11px/1 'Inter',system-ui,sans-serif;font-style:normal;letter-spacing:.04em}}
 @media (min-width:1280px){html body main #about .about{grid-template-columns:minmax(0,1fr) 340px}html body main #about .flip{max-width:340px}html body main #about .card h2{font-size:64px}html body main #about .card .tag{font-size:14px}html body main #about .card p.lead{font-size:22px;line-height:1.7}html body main #about .card p:not(.lead):not(.meta){font-size:20px;line-height:1.7}html body main #about .card p.meta{font-size:20px}}
@@ -1450,6 +1461,18 @@ html body .links a:active{opacity:.6}
 html body .btn:active,html body .cta:active{filter:brightness(.92)}
 html body .fs-btn:active{background:rgba(20,17,13,.95)}
 @media (prefers-reduced-motion:reduce){html body .btn:active,html body .cta:active,html body .ico:active,html body .more-btn:active,html body .fs-btn:active,html body #menu:active,html body #to-top:active,html body .mcard .x:active,html body .vt button:active,html body .card.feat:active{transform:none!important}}
+</style>
+<style>
+/* tighter spacing when a phone/tablet shows the desktop layout in portrait (Desktop site mode) */
+@media (min-width:769px) and (orientation:portrait){
+html body main section[id]{min-height:0!important;padding-top:28px!important;padding-bottom:28px!important}
+html body main section#home.hero{min-height:0!important;padding-top:40px!important;padding-bottom:48px!important;margin-bottom:8px!important}
+html body main section#home.hero>.scroll-cue{display:none!important}
+html body main #about{min-height:0!important}
+html body main #experiences{margin:28px 0 20px!important}
+html body main #projects .gha{margin-top:20px!important}
+html body main #projects .card.feat{margin-bottom:14px!important}
+}
 </style>
 </body>
 </html>
