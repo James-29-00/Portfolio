@@ -111,7 +111,7 @@ footer{text-align:right;font-size:11px;color:var(--muted);padding:24px 0 40px}
  .links{display:none;position:absolute;top:56px;left:0;right:0;flex-direction:column;align-items:flex-start;background:var(--bg);padding:16px 24px;border-bottom:1px solid var(--line)}
  .links.open{display:flex}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tri{animation:none}.fade{opacity:1;transform:none;transition:none}}
+@media not all{html{scroll-behavior:auto}.tri{animation:none}.fade{opacity:1;transform:none;transition:none}}
 body{font-family:'Inter',sans-serif;font-size:15px;line-height:1.6}
 h1,h2,h3{font-family:'Inter',sans-serif;font-weight:800;letter-spacing:-.04em;line-height:1.05}
 .hero h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.045em}
@@ -434,7 +434,7 @@ html body main section#skills .chip{background:color-mix(in srgb,var(--text) 6%,
 #experiences .tl>div.on::after{background-color:var(--green);transform:scale(1.14);box-shadow:0 0 0 0 rgba(238,106,18,.4);animation:tlPulse 2.4s ease-out infinite}
 #experiences .tl>div:last-child time{background:var(--green);color:#fff;text-align:center;padding:3px 0;border-radius:999px}
 @keyframes tlPulse{0%{box-shadow:0 0 0 0 rgba(238,106,18,.4)}70%{box-shadow:0 0 0 10px rgba(238,106,18,0)}100%{box-shadow:0 0 0 0 rgba(238,106,18,0)}}
-@media (prefers-reduced-motion:reduce){#experiences .tl>div.on::after,#experiences .tl>div:last-child time{animation:none}#experiences .tl>div>*{transition:none}}
+@media not all{#experiences .tl>div.on::after,#experiences .tl>div:last-child time{animation:none}#experiences .tl>div>*{transition:none}}
 @media (max-width:768px){#experiences .exp.tl{gap:14px}#experiences .tl>div{padding:14px 14px 18px 52px}#experiences .tl time{left:auto;top:auto;width:auto}#experiences .tl>div:last-child time{display:inline-block;width:auto;padding:3px 12px}#experiences .tl>div::before{left:20.5px;top:27px;bottom:-41px}#experiences .tl>div::after{left:9px;top:14px}}
 #experiences .tl>div:nth-child(1){--ic:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Crect%20width='20'%20height='14'%20x='2'%20y='7'%20rx='2'%20ry='2'/%3E%3Cpath%20d='M16%2021V5a2%202%200%200%200-2-2h-4a2%202%200%200%200-2%202v16'/%3E%3C/svg%3E")}
 #experiences .tl>div:nth-child(2){--ic:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='none'%20stroke='white'%20stroke-width='2'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Ccircle%20cx='12'%20cy='8'%20r='6'/%3E%3Cpath%20d='M15.477%2012.89%2017%2022l-5-3-5%203%201.523-9.11'/%3E%3C/svg%3E")}
@@ -544,7 +544,7 @@ a.ico{text-decoration:none}
 .mcard .x:hover{background:var(--text);color:var(--bg)}
 .mcard .soon{margin:12px 0 0;gap:10px}.mcard .soon li{font-size:13.5px;line-height:1.5}
 @media (max-width:768px){.shot:has(.mcard.open){aspect-ratio:auto;min-height:340px}}
-@media (prefers-reduced-motion:reduce){.mcard,.mcard.open{transition:none}}
+@media not all{.mcard,.mcard.open{transition:none}}
 .btn.off,.row>span.ico.off{opacity:.55;cursor:not-allowed;pointer-events:none}
 .btn.off{background:transparent;color:var(--muted);border:1px solid color-mix(in srgb,var(--text) 22%,transparent)}
 .shot:has(.mcard){overflow:visible}.shot .sd{border-radius:0 0 13px 13px}
@@ -604,7 +604,7 @@ main .card.feat.pos .shot.pvon .pos-shot{opacity:0;transition:opacity .35s}
 ::view-transition-new(root){animation:vtReveal .5s cubic-bezier(.4,0,.2,1)}
 html.tsw *,html.tsw *::before,html.tsw *::after{transition:none!important}
 @keyframes vtReveal{from{clip-path:circle(0 at var(--vx,50%) var(--vy,50%))}to{clip-path:circle(150vmax at var(--vx,50%) var(--vy,50%))}}
-@media (prefers-reduced-motion:reduce){.feat .shot,.btn.mag,.cta.mag{transition:none}.feat .shot:hover{transform:none}}
+@media not all{.feat .shot,.btn.mag,.cta.mag{transition:none}.feat .shot:hover{transform:none}}
 .hero h1 i{position:relative}
 .hero h1 i::after{content:"";position:absolute;left:0;right:.04em;bottom:-.16em;height:.2em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath d='M2 6C22 1.5 40 9 62 4.5S100 7.5 118 3' fill='none' stroke='%23ee6a12' stroke-width='3' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center/100% 100% no-repeat;clip-path:inset(0 100% 0 0);animation:ulDraw .9s cubic-bezier(.65,0,.35,1) 1s forwards;pointer-events:none}
 @keyframes ulDraw{to{clip-path:inset(0 0 0 0)}}
@@ -618,7 +618,7 @@ html.tsw *,html.tsw *::before,html.tsw *::after{transition:none!important}
 .mq-g span{display:inline-flex;align-items:center;gap:30px;padding:14px 0 14px 30px;font:600 12px 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:color-mix(in srgb,var(--muted) 45%,#8a5a3a);white-space:nowrap}
 .mq-g span::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--green);opacity:.75}
 @keyframes mqMove{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.hero h1 i::after{animation:none;clip-path:none}.fade .st{opacity:1!important;animation:none!important}.mq-t{animation:none}.mq{overflow-x:auto}}
+@media not all{.hero h1 i::after{animation:none;clip-path:none}.fade .st{opacity:1!important;animation:none!important}.mq-t{animation:none}.mq{overflow-x:auto}}
 /* end typography refine */
 .mq{-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
 .mq-t{animation-duration:75s}
@@ -634,7 +634,7 @@ nav #theme.ico{background:transparent;color:var(--text);border:1px solid color-m
 nav #theme.ico:hover{background:var(--text);color:var(--bg)}
 .hero .icons a[aria-label="Messenger"]{display:none}
 @keyframes cellPop{from{opacity:0;transform:scale(.35)}to{opacity:1;transform:none}}
-@media all{.ghc:not(.rp) .gcg i{opacity:0}.ghc.rp .gcg i{animation:cellPop .45s cubic-bezier(.2,.8,.2,1) var(--ci,0s) backwards}}@media (prefers-reduced-motion:no-preference){.tl>div{transition:opacity .35s,transform .7s cubic-bezier(.2,.8,.2,1)}.fade:not(.in) .tl>div{transform:translateX(-28px)}}
+@media all{.ghc:not(.rp) .gcg i{opacity:0}.ghc.rp .gcg i{animation:cellPop .45s cubic-bezier(.2,.8,.2,1) var(--ci,0s) backwards}}@media all{.tl>div{transition:opacity .35s,transform .7s cubic-bezier(.2,.8,.2,1)}.fade:not(.in) .tl>div{transform:translateX(-28px)}}
 .skip{position:absolute;left:12px;top:-60px;z-index:1000;padding:10px 16px;border-radius:8px;background:var(--text);color:var(--bg);font:600 13px 'Inter',sans-serif;text-decoration:none;transition:top .2s}.skip:focus{top:12px}
 #keyboard-holder:focus-visible{outline:2px solid var(--green);outline-offset:6px;border-radius:14px}
 
@@ -699,7 +699,7 @@ main section#projects .card.feat .mcard{top:0;right:0;bottom:0;left:0;width:auto
 main section#projects .card.feat .mcard .soon{flex:none;margin:10px 0 0;gap:9px;align-content:start}
 main section#projects .card.feat .mcard .soon b{color:var(--green-d);font-weight:700}
 main section#projects .card.feat .row{margin-top:12px}
-@media (prefers-reduced-motion:reduce){main section#projects .card.feat .shot:hover{transform:none}}
+@media not all{main section#projects .card.feat .shot:hover{transform:none}}
 </style>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com"><link rel="preload" as="script" href="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js">
   <!-- CSS and local JavaScript are bundled in this HTML. Images and resume stay external files. -->
@@ -880,9 +880,9 @@ document.getElementById('theme').onclick=function(){var r=document.documentEleme
 try{var s=localStorage.getItem('theme');if(s)document.documentElement.setAttribute('data-theme',s)}catch(e){}
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});
 document.querySelectorAll('.fade').forEach(function(el){io.observe(el)});
-(function(){var st=[].slice.call(document.querySelectorAll('.tl>div'));if(!st.length)return;var box=st[0].parentNode,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;if(!reduce)box.classList.add('js');function f(){var mid=innerHeight*.5,b=null,bd=1e9,gap=parseFloat(getComputedStyle(box).rowGap)||0,dy=innerWidth<=768?27:28;st.forEach(function(s){var r=s.getBoundingClientRect(),d=Math.abs(r.top+40-mid);if(d<bd){bd=d;b=s}var y=r.top+dy,p=Math.max(0,Math.min(1,(mid-y)/(r.height+gap)));s.style.setProperty('--p',(p*100).toFixed(1)+'%');s.classList.toggle('done',y<=mid);if(r.top<innerHeight*.92)s.classList.add('rev')});st.forEach(function(s){s.classList.toggle('on',s===b)})}var q=0,g=function(){q||(q=requestAnimationFrame(function(){q=0;f()}))};addEventListener('scroll',g,{passive:true});addEventListener('resize',g);f()})();
+(function(){var st=[].slice.call(document.querySelectorAll('.tl>div'));if(!st.length)return;var box=st[0].parentNode,reduce=false;if(!reduce)box.classList.add('js');function f(){var mid=innerHeight*.5,b=null,bd=1e9,gap=parseFloat(getComputedStyle(box).rowGap)||0,dy=innerWidth<=768?27:28;st.forEach(function(s){var r=s.getBoundingClientRect(),d=Math.abs(r.top+40-mid);if(d<bd){bd=d;b=s}var y=r.top+dy,p=Math.max(0,Math.min(1,(mid-y)/(r.height+gap)));var pv=(p*100).toFixed(1)+'%';if(s._pv!==pv){s._pv=pv;s.style.setProperty('--p',pv)}s.classList.toggle('done',y<=mid);if(r.top<innerHeight*.92)s.classList.add('rev')});st.forEach(function(s){s.classList.toggle('on',s===b)})}var q=0,g=function(){q||(q=requestAnimationFrame(function(){q=0;f()}))};addEventListener('scroll',g,{passive:true});addEventListener('resize',g);f()})();
 (function(){var p=document.getElementById('typer');if(!p)return;var full=p.textContent;p.setAttribute('aria-label',full);
-if(window.matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+if(false)return;
 p.innerHTML='<span></span><span class="caret"></span>';var s=p.firstChild;s.textContent=full;var lh=parseFloat(getComputedStyle(p).lineHeight)||(p.offsetHeight/2);var fit=function(){};p.style.height=p.scrollHeight+'px';s.textContent='';
 var Q=[['t','POS systems, dashboards and movie discovery apps for small businesses.']],i=0,j=0,cur='';
 function r(){return 18+Math.random()*22}
@@ -1120,7 +1120,7 @@ window.KEYCAP_LOGOS={"perplexity":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgA
   const up = () => { down = null; };
   box.addEventListener('pointerup', up); box.addEventListener('pointercancel', up);
 
-  const ray = new T.Raycaster(), pt = new T.Vector2(); let down = null, hov = null, seen = 0, lt = performance.now() / 1000, t0 = 1e12, tm = [0, 0], ms = [0, 0], ac;
+  const ray = new T.Raycaster(), pt = new T.Vector2(); let down = null, hov = null, seen = 0, lt = performance.now() / 1000, t0 = matchMedia('(prefers-reduced-motion:reduce)').matches ? -9 : 1e12, tm = [0, 0], ms = [0, 0], ac;
   const pick = e => { grp.updateMatrixWorld(true); cam.updateMatrixWorld(); const r = box.getBoundingClientRect(); pt.set((e.clientX - r.left) / r.width * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(pt, cam); const h = ray.intersectObjects(ks, true)[0]; let o = h && h.object; while (o && !ks.includes(o)) o = o.parent; return o || null; };
   const bounce = x => { const n = 7.5625, d = 2.75; return x < 1 / d ? n * x * x : x < 2 / d ? n * (x -= 1.5 / d) * x + .75 : x < 2.5 / d ? n * (x -= 2.25 / d) * x + .9375 : n * (x -= 2.625 / d) * x + .984375; };
   box.addEventListener('pointermove', e => { { const h = pick(e), ph = hov; hov = h || (rp0 >= 0 && performance.now() / 1000 - rp0 < 1.1 ? hov : null); if (hov && hov !== ph) tick(hov, .7); } const r = box.getBoundingClientRect(); tm[0] = (e.clientX - r.left) / r.width - 0.5; tm[1] = (e.clientY - r.top) / r.height - 0.5; });
@@ -1172,20 +1172,20 @@ window.KEYCAP_LOGOS={"perplexity":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgA
   var kIk = 30, kLr = 0; ['pointermove', 'pointerdown', 'pointerup', 'pointerleave'].forEach(e => box.addEventListener(e, () => { kIk = 30; }));
   function size() {
     kIk = 30; const w = box.clientWidth, h = box.clientHeight; if (!w || !h) return;
-    if (!seen) { seen = 1; t0 = 1e12; }
+    if (!seen) { seen = 1; t0 = matchMedia('(prefers-reduced-motion:reduce)').matches ? -9 : 1e12; }
     R.setSize(w, h, false); cam.aspect = w / h;
     const d = Math.max(5, (matchMedia('(min-width:769px)').matches ? 8.4 : 6.6) / (2 * 0.1584 * (w / h))); cam.position.set(0, d * 0.766, d * 0.643);
     cam.lookAt(0, -0.05, 0); cam.updateProjectionMatrix();
   }
   new ResizeObserver(size).observe(box); size(); addEventListener('load', size); document.fonts && document.fonts.ready && document.fonts.ready.then(size); box.addEventListener('pointerenter', () => { vis = true; size(); });
-  let gt = 0, wf = 0, rp0 = -1, nxt = performance.now() / 1000 + 6; const idleOff = false;
+  let gt = 0, wf = 0, rp0 = -1, nxt = performance.now() / 1000 + 6; const idleOff = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const wv = (k, n) => { if (rp0 < 0) return 0; const u = k.userData, d = ((u.i % 5) + Math.floor(u.i / 5) * 0.6) * 0.1, q = (n - rp0 - d) / 0.4; return q > 0 && q < 1 ? Math.sin(Math.PI * q) : 0; };
-  let vis = true; new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(box);
+  const MQ769 = matchMedia('(min-width:769px)'); let vis = true; new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(box);
 
   (function loop(t) {
     requestAnimationFrame(loop);
     if (document.hidden || !vis || !box.clientWidth) return;
-    grp.rotation.set(...(matchMedia('(min-width:769px)').matches ? [0, 0.785, 0] : [0, 0.785, 0])); grp.position.x = 0; grp.scale.setScalar(matchMedia('(min-width:769px)').matches ? 1.1 : 0.97);
+    grp.rotation.set(...(MQ769.matches ? [0, 0.785, 0] : [0, 0.785, 0])); grp.position.x = 0; grp.scale.setScalar(MQ769.matches ? 1.1 : 0.97);
     const n = performance.now() / 1000, dt = Math.min((n - lt) * 60, 3); lt = n;
     if (t0 > 1e11) { if (!gt) { gt = n; R.domElement.style.opacity = 0; } if ((kcPend === 0 || n - gt > 3) && wf++ >= 2) { t0 = n + 0.3; R.domElement.style.opacity = ''; } else { ks.forEach(k => { k.visible = true; }); R.render(scene, cam); return; } }
     if (!idleOff && n > nxt && !down && !hov && !pressed) { rp0 = n; nxt = n + 8 + Math.random() * 4; }
@@ -1325,7 +1325,7 @@ html:root:root:root body main #keyboard-holder .kc-tip,html:root:root:root body 
 html main section#home.hero>.scroll-cue{bottom:118px}
 }
 /* hero motion: availability dot pulse, button hover lift, scroll cue bounce */
-@media (prefers-reduced-motion:no-preference){
+@media all{
 @keyframes heroDot{0%{box-shadow:0 0 0 0 rgba(34,170,94,.55)}70%,100%{box-shadow:0 0 0 8px rgba(34,170,94,0)}}
 @keyframes heroBob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
 .hero .tag .dot{animation:heroDot 2s ease-out infinite}
@@ -1407,10 +1407,10 @@ html body main #about .ph img.real{object-position:50% 18%}
 #to-top:hover{border-color:var(--green);color:var(--green-d)}
 #to-top:active{transform:scale(.94)}
 #to-top svg{width:20px;height:20px}
-@media (prefers-reduced-motion:reduce){#to-top{transition:none}}
+@media not all{#to-top{transition:none}}
 </style>
 <script>addEventListener('load',function(){try{document.fonts.load("900 46px Montserrat");document.fonts.load("500 19px Inter")}catch(e){}})</script>
-<script>(function(){var f=document.querySelector('#about .flip');if(!f)return;function t(){f.classList.toggle('flipped')}f.addEventListener('click',t);f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}});if(window.IntersectionObserver){var tm;new IntersectionObserver(function(es){es.forEach(function(x){clearTimeout(tm);if(x.isIntersecting){tm=setTimeout(function(){f.classList.add('flipped')},500)}else{f.classList.remove('flipped')}})},{threshold:.6}).observe(f)}})();</script>
+<script>(function(){var f=document.querySelector('#about .flip');if(!f)return;function t(){f.classList.toggle('flipped')}f.addEventListener('click',t);f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}});if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&window.IntersectionObserver){var tm;new IntersectionObserver(function(es){es.forEach(function(x){clearTimeout(tm);if(x.isIntersecting){tm=setTimeout(function(){f.classList.add('flipped')},500)}else{f.classList.remove('flipped')}})},{threshold:.6}).observe(f)}})();</script>
 <div id="sp-bar" aria-hidden="true"><i></i></div>
 <button type="button" id="to-top" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></button>
 <script>(function(){var bar=document.querySelector('#sp-bar i'),btn=document.getElementById('to-top');if(!bar||!btn)return;var t=false;function u(){t=false;var d=document.documentElement,m=d.scrollHeight-window.innerHeight,y=window.pageYOffset||d.scrollTop;bar.style.transform='scaleX('+(m>0?Math.min(1,Math.max(0,y/m)):0)+')';btn.classList.toggle('show',y>600)}function r(){if(!t){t=true;requestAnimationFrame(u)}}addEventListener('scroll',r,{passive:true});addEventListener('resize',r);btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});u()})();</script>
@@ -1418,7 +1418,7 @@ html body main #about .ph img.real{object-position:50% 18%}
 .hero .icons .ico:hover{color:var(--bg)!important;border-color:var(--text)!important}
 .copy-toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);background:var(--text);color:var(--bg);font:600 13px/1 'Inter',sans-serif;padding:11px 18px;border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.25);opacity:0;pointer-events:none;z-index:10000;transition:opacity .25s,transform .25s}
 .copy-toast.show{opacity:1;transform:translate(-50%,0)}
-@media (prefers-reduced-motion:no-preference){
+@media all{
 .btn,.cta,.ico{transition:transform .18s ease,background .2s,color .2s,box-shadow .2s}
 .btn:hover,.cta:hover,.ico:hover{transform:translateY(-2px)}
 .btn:active,.cta:active,.ico:active{transform:translateY(0) scale(.96);box-shadow:none}
@@ -1460,7 +1460,7 @@ html body .more-btn:active,html body .fs-btn:active,html body #menu:active,html 
 html body .links a:active{opacity:.6}
 html body .btn:active,html body .cta:active{filter:brightness(.92)}
 html body .fs-btn:active{background:rgba(20,17,13,.95)}
-@media (prefers-reduced-motion:reduce){html body .btn:active,html body .cta:active,html body .ico:active,html body .more-btn:active,html body .fs-btn:active,html body #menu:active,html body #to-top:active,html body .mcard .x:active,html body .vt button:active,html body .card.feat:active{transform:none!important}}
+@media not all{html body .btn:active,html body .cta:active,html body .ico:active,html body .more-btn:active,html body .fs-btn:active,html body #menu:active,html body #to-top:active,html body .mcard .x:active,html body .vt button:active,html body .card.feat:active{transform:none!important}}
 </style>
 <style>
 /* tighter spacing when a phone/tablet shows the desktop layout in portrait (Desktop site mode) */
@@ -1472,6 +1472,37 @@ html body main #about{min-height:0!important}
 html body main #experiences{margin:28px 0 20px!important}
 html body main #projects .gha{margin-top:20px!important}
 html body main #projects .card.feat{margin-bottom:14px!important}
+}
+</style>
+<style>
+/* smoother animation on phones / touch screens */
+@media (hover:none),(max-width:768px){
+*{-webkit-tap-highlight-color:transparent}
+a,button,.flip,[role=button]{touch-action:manipulation}
+*:not(.kc-tip),*:not(.kc-tip)::before,*:not(.kc-tip)::after{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.flip{-webkit-perspective:1400px}
+.fi{will-change:transform;-webkit-transform-style:preserve-3d}
+.mq-t{will-change:transform;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.feat .shot video.pv{will-change:opacity;transform:translateZ(0)}
+.ghc .gcg{contain:layout paint}
+.feat .shot:hover:not(:has(.mcard.open)),main section#projects .card.feat .shot:hover:not(:has(.mcard.open)){transform:none!important}
+}
+</style>
+<style>
+/* flip card back: show the whole stats image (no cropping) and hide the Flip pill while flipped */
+html body main #about .ph2 img{object-fit:contain!important;object-position:center!important;background:#0d0f0e}
+html body main #about .flip .fh{transition:opacity .25s}
+html body main #about .flip.flipped .fh{opacity:0}
+</style>
+<style>
+/* Reduce Motion: stop constant/large movement, shorten the rest */
+@media (prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.mq-t,.tri,.hero .tag .dot,main section#home.hero>.scroll-cue span,.kc-tip.on,#experiences .tl>div.on::after{animation:none!important}
+.mq{overflow-x:auto}
+.fade.in .st{animation-duration:.25s!important}
+.ghc.rp .gcg i{animation-duration:.2s!important}
+.hero h1 i::after{animation-duration:.3s!important}
 }
 </style>
 </body>
