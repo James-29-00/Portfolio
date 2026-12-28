@@ -727,6 +727,13 @@ html body main .card.feat.pos .shot:not(:has(.mcard.open)){aspect-ratio:1280/628
   <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">TMDB API</span><span class="chip">Cloudflare Workers + D1</span><span class="chip">PWA</span></div>
   
   <div class="row"><a class="btn" href="https://mycinefind.vercel.app/" target="_blank" rel="noopener">View Live</a><button type="button" class="more-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="m-cf">More details</button></div></div></div>
+ <div class="card feat pos"><div class="shot" data-video="goodtrade.mp4"><div class="mcard" id="m-gt" role="dialog" aria-label="The Good Trade details" aria-hidden="true"><div class="mh"><div class="mt">The Good Trade details</div><button type="button" class="x" aria-label="Close details">&times;</button></div><ul class="soon"><li><b>Problem</b> Taking shirt orders through chat makes sizes and order details easy to miss.</li><li><b>Solution</b> An online store where buyers browse designs, choose a size and pre-order, with orders connected to Google Sheets.</li><li><b>My role</b> Design, front end, Google Apps Script order system and deployment.</li></ul></div><a class="cf-open" href="https://james-29-00.github.io/GoodTrade/" target="_blank" rel="noopener" aria-label="Open the live The Good Trade site"></a><img class="pos-shot" loading="lazy" decoding="async" width="1280" height="720" alt="The Good Trade homepage preview" src="images/goodtrade.jpg" onerror="this.style.display='none'"></div>
+  <div><div class="ttl"><h3>The Good Trade</h3><span class="chip" style="background:color-mix(in srgb,var(--green) 16%,transparent);color:var(--green-d);font-weight:600">Client project</span></div><div class="tag">Online Clothing Store</div>
+  <p>A shop site for heavyweight tees: browse the designs, pick a size and pre-order online.</p>
+  <div class="tag" style="margin-top:16px;text-transform:none;letter-spacing:0;font-size:14px;color:var(--text)">Highlights: front and back shirt views, size chart and shirt search.</div>
+  <div class="tag" style="margin-top:24px">Built with</div>
+  <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Tailwind CSS</span><span class="chip">Google Apps Script</span><span class="chip">Google Sheets</span></div>
+  <div class="row"><a class="btn" href="https://james-29-00.github.io/GoodTrade/" target="_blank" rel="noopener">View Live</a><button type="button" class="more-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="m-gt">More details</button></div></div></div>
  <div class="card gha"><div class="ghh"><div><h3>GitHub Activity</h3><div class="tag">Contributions in the last year</div></div><a class="btn" href="https://github.com/James-29-00" target="_blank" rel="noopener">View GitHub profile</a></div>
   <div class="ghc" id="ghchart" aria-label="GitHub contribution chart"></div>
   <div class="ghs"><div class="stat"><b data-s="total">4,659</b>contributions in the last year</div><div class="stat"><b data-s="last30">11</b>active days in the last 30 days</div><div class="stat"><b data-s="active">82</b>active days</div><div class="stat"><b data-s="streak">34</b>longest streak (days)</div></div></div>
@@ -1492,5 +1499,8 @@ html body main #contact#contact .contact .card{box-shadow:none!important}
 html body footer.wrap{text-align:center;border-top:1px solid color-mix(in srgb,var(--text) 12%,transparent)}
 html body main #contact#contact .contact p.cmeta{text-transform:none!important;letter-spacing:normal!important}
 </style>
+<style>#keyboard-holder,#keyboard-holder *{caret-color:transparent!important;-webkit-user-select:none;user-select:none}</style>
+<style>html body main section#projects#projects .card.card.feat.feat>.shot{aspect-ratio:16/9!important;height:auto!important;max-height:none!important;min-height:0!important}</style>
+<script>(function(){var c=document.querySelectorAll('#projects .card.feat'),w=0;function eq(){c.forEach(function(e){e.style.minHeight=''});var h=Math.max.apply(null,[].map.call(c,function(e){return e.offsetHeight}));c.forEach(function(e){e.style.minHeight=h+'px'})}addEventListener('load',eq);addEventListener('resize',function(){if(innerWidth!==w){w=innerWidth;eq()}});document.fonts&&document.fonts.ready.then(eq);eq()})();</script>
 </body>
 </html>
