@@ -1754,5 +1754,31 @@ html body main section#projects .card.feat.pos>.shot{background:#f4f3f1!importan
 <style id="pv-loading-fix">@media (min-width:769px){html body main section#projects#projects#projects .card.feat>.shot.pvload::after{inset:auto auto 12px 12px!important;width:max-content!important;height:max-content!important;margin:0!important;transform:none!important;box-shadow:none!important;opacity:1!important}}</style>
 <style id="pv-seek">.pv-seek{display:none}@media (min-width:769px){.shot .pv-seek{display:block;position:absolute;left:14px;right:60px;bottom:20px;height:20px;width:auto;margin:0;padding:0;border:0;background:transparent;z-index:4;cursor:pointer;accent-color:#c2410c;opacity:0;pointer-events:none;transition:opacity .2s;filter:drop-shadow(0 0 3px rgba(0,0,0,.6))}.shot.pvon:hover .pv-seek,.shot.pvon .pv-seek:focus-visible{opacity:1;pointer-events:auto}.shot:has(.mcard.open) .pv-seek{visibility:hidden}}</style>
 <script>document.querySelectorAll('.feat .shot video.pv').forEach(function(v){var r=document.createElement('input');r.type='range';r.className='pv-seek';r.min=0;r.max=1000;r.value=0;r.setAttribute('aria-label','Seek video preview');v.parentNode.appendChild(r);v.addEventListener('timeupdate',function(){if(v.duration)r.value=v.currentTime/v.duration*1000});r.addEventListener('input',function(){if(v.duration)v.currentTime=r.value/1000*v.duration});r.addEventListener('click',function(e){e.stopPropagation()})})</script>
+<style id="pv-seek-clean">@media (min-width:769px){
+html body main section#projects .shot input.pv-seek{-webkit-appearance:none!important;appearance:none!important;background:transparent!important;border:0!important;box-shadow:none!important;outline:none!important;bottom:20px!important;height:20px!important;filter:none!important}
+html body main section#projects .shot input.pv-seek:focus-visible{outline:2px solid #fff!important;outline-offset:2px;border-radius:999px!important}
+html body main section#projects .shot input.pv-seek::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#c2410c var(--p,0%),rgba(255,255,255,.75) var(--p,0%));box-shadow:0 0 0 1px rgba(20,17,13,.35)}
+html body main section#projects .shot input.pv-seek::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;margin-top:-4px;border:0;border-radius:50%;background:#c2410c;box-shadow:0 0 0 2px #fff}
+html body main section#projects .shot input.pv-seek::-moz-range-track{height:4px;border-radius:4px;background:rgba(255,255,255,.75)}
+html body main section#projects .shot input.pv-seek::-moz-range-progress{height:4px;background:#c2410c}
+html body main section#projects .shot input.pv-seek::-moz-range-thumb{width:12px;height:12px;border:2px solid #fff;border-radius:50%;background:#c2410c}
+}</style>
+<script>document.querySelectorAll('.feat .shot').forEach(function(h){var v=h.querySelector('video.pv'),r=h.querySelector('.pv-seek');if(!v||!r)return;function f(){r.style.setProperty('--p',r.value/10+'%')}v.addEventListener('timeupdate',f);r.addEventListener('input',f)})</script>
+<style id="pv-yt">.pv-ctl{display:none}@media (min-width:769px){
+html body main section#projects#projects .card.feat>.shot input.pv-seek{left:14px!important;right:14px!important;bottom:46px!important;width:auto!important}
+html body main section#projects#projects .card.feat>.shot .pv-ctl{display:flex;align-items:center;gap:8px;position:absolute;left:12px;bottom:10px;z-index:4;opacity:0;pointer-events:none;transition:opacity .2s;color:#fff;font:600 12px/1 system-ui,sans-serif}
+html body main section#projects#projects .card.feat>.shot .pv-ctl button,html body main section#projects#projects .card.feat>.shot .fs-btn{width:32px;height:32px;bottom:10px}
+html body main section#projects#projects .card.feat>.shot .pv-ctl button{display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:rgba(20,17,13,.82);color:#fff;cursor:pointer}
+html body main section#projects#projects .card.feat>.shot .pv-ctl span{background:rgba(20,17,13,.82);padding:6px 9px;border-radius:999px;font-variant-numeric:tabular-nums}
+html body main section#projects#projects .card.feat>.shot.pvon:not(:hover):not(.pvpaused) .fs-btn:not(:focus-visible){opacity:0!important;pointer-events:none!important}
+html body main section#projects#projects .card.feat>.shot.pvon:hover .pv-ctl,html body main section#projects#projects .card.feat>.shot.pvon.pvpaused .pv-ctl,html body main section#projects#projects .card.feat>.shot .pv-ctl:focus-within{opacity:1;pointer-events:auto}
+html body main section#projects#projects .card.feat>.shot.pvon.pvpaused input.pv-seek{opacity:1!important;pointer-events:auto!important}
+html body main section#projects#projects .card.feat>.shot:has(.mcard.open) .pv-ctl{visibility:hidden}}</style>
+<script>document.querySelectorAll('.feat .shot').forEach(function(h){var v=h.querySelector('video.pv');if(!v)return;var c=document.createElement('div');c.className='pv-ctl';c.innerHTML='<button type="button"></button><span>0:00 / 0:00</span>';h.appendChild(c);var b=c.firstChild,t=c.lastChild,stop=false;
+function icon(){var p=v.paused;b.setAttribute('aria-label',p?'Play preview':'Pause preview');b.innerHTML='<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="'+(p?'M7 4l13 8-13 8z':'M6 4h4v16H6zM14 4h4v16h-4z')+'"/></svg>'}
+function m(x){x=Math.floor(x||0);return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}
+b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();if(v.paused){stop=false;h.classList.remove('pvpaused');v.play().catch(function(){})}else{stop=true;h.classList.add('pvpaused');v.pause()}});
+v.addEventListener('play',function(){if(stop&&!document.fullscreenElement){v.pause()}else{stop=false;h.classList.remove('pvpaused')}icon()});v.addEventListener('pause',icon);
+['timeupdate','durationchange'].forEach(function(n){v.addEventListener(n,function(){t.textContent=m(v.currentTime)+' / '+m(v.duration)})});icon()})</script>
 </body>
 </html>
