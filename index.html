@@ -1730,5 +1730,10 @@ html body main section#contact#contact#contact#contact{--fh:60px}
 <style id="gh-no-hover">html body main .card.gha:hover{transform:none!important}html body main .gha .gcg i[data-t]:hover{box-shadow:none}</style>
 <style id="hero-no-sideways">html,body{overflow-x:clip}</style>
 <style id="corner-consistency">html body :is(.btn,.cta,a.ico,.navr .cta,.navr .ico){border-radius:8px!important}html body main .card{border-radius:14px!important}</style>
+<style id="video-top-crop">/* The recordings have a 38px black bar on top (1280x720): show only the 1280x682 picture */
+html body main section#projects#projects#projects .card.card.feat.feat>.shot[data-video]{aspect-ratio:1280/682!important;height:auto!important;min-height:0!important}
+html body main .feat .shot[data-video] video.pv{object-fit:cover!important;object-position:center bottom!important}
+html body main .feat .shot[data-video] video.pv:fullscreen{object-fit:contain!important;object-view-box:inset(38px 0 0 0)}
+</style>
 </body>
 </html>
