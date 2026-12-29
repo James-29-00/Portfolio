@@ -1757,19 +1757,21 @@ html body main section#projects .card.feat.pos>.shot{background:#f4f3f1!importan
 <style id="pv-seek-clean">@media (min-width:769px){
 html body main section#projects .shot input.pv-seek{-webkit-appearance:none!important;appearance:none!important;background:transparent!important;border:0!important;box-shadow:none!important;outline:none!important;bottom:20px!important;height:20px!important;filter:none!important}
 html body main section#projects .shot input.pv-seek:focus-visible{outline:2px solid #fff!important;outline-offset:2px;border-radius:999px!important}
-html body main section#projects .shot input.pv-seek::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#c2410c var(--p,0%),rgba(255,255,255,.75) var(--p,0%));box-shadow:0 0 0 1px rgba(20,17,13,.35)}
-html body main section#projects .shot input.pv-seek::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;margin-top:-4px;border:0;border-radius:50%;background:#c2410c;box-shadow:0 0 0 2px #fff}
-html body main section#projects .shot input.pv-seek::-moz-range-track{height:4px;border-radius:4px;background:rgba(255,255,255,.75)}
-html body main section#projects .shot input.pv-seek::-moz-range-progress{height:4px;background:#c2410c}
-html body main section#projects .shot input.pv-seek::-moz-range-thumb{width:12px;height:12px;border:2px solid #fff;border-radius:50%;background:#c2410c}
+html body main section#projects .shot input.pv-seek::-webkit-slider-runnable-track{height:3px;border-radius:4px;background:linear-gradient(90deg,#c2410c var(--p,0%),rgba(255,255,255,.75) var(--p,0%));box-shadow:0 0 0 1px rgba(20,17,13,.35)}
+html body main section#projects .shot input.pv-seek::-webkit-slider-thumb{-webkit-appearance:none;width:10px;height:10px;margin-top:-3.5px;border:0;border-radius:50%;background:#c2410c;box-shadow:0 0 0 2px #fff}
+html body main section#projects .shot input.pv-seek::-moz-range-track{height:3px;border-radius:4px;background:rgba(255,255,255,.75)}
+html body main section#projects .shot input.pv-seek::-moz-range-progress{height:3px;background:#c2410c}
+html body main section#projects .shot input.pv-seek::-moz-range-thumb{width:10px;height:10px;border:2px solid #fff;border-radius:50%;background:#c2410c}
 }</style>
 <script>document.querySelectorAll('.feat .shot').forEach(function(h){var v=h.querySelector('video.pv'),r=h.querySelector('.pv-seek');if(!v||!r)return;function f(){r.style.setProperty('--p',r.value/10+'%')}v.addEventListener('timeupdate',f);r.addEventListener('input',f)})</script>
 <style id="pv-yt">.pv-ctl{display:none}@media (min-width:769px){
-html body main section#projects#projects .card.feat>.shot input.pv-seek{left:14px!important;right:14px!important;bottom:46px!important;width:auto!important}
-html body main section#projects#projects .card.feat>.shot .pv-ctl{display:flex;align-items:center;gap:8px;position:absolute;left:12px;bottom:10px;z-index:4;opacity:0;pointer-events:none;transition:opacity .2s;color:#fff;font:600 12px/1 system-ui,sans-serif}
-html body main section#projects#projects .card.feat>.shot .pv-ctl button,html body main section#projects#projects .card.feat>.shot .fs-btn{width:32px;height:32px;bottom:10px}
+html body main section#projects#projects .card.feat>.shot input.pv-seek{left:14px!important;right:14px!important;bottom:36px!important;width:auto!important}
+html body main section#projects#projects .card.feat>.shot .pv-ctl{display:flex;align-items:center;gap:6px;position:absolute;left:12px;bottom:8px;z-index:4;opacity:0;pointer-events:none;transition:opacity .2s;color:#fff;font:600 10.5px/1 system-ui,sans-serif}
+html body main section#projects#projects .card.feat>.shot .pv-ctl button,html body main section#projects#projects .card.feat>.shot .fs-btn{width:26px;height:26px;bottom:8px}
+html body main section#projects#projects .card.feat>.shot .pv-ctl button svg{width:11px;height:11px}
+html body main section#projects#projects .card.feat>.shot .fs-btn svg{width:14px;height:14px}
 html body main section#projects#projects .card.feat>.shot .pv-ctl button{display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:rgba(20,17,13,.82);color:#fff;cursor:pointer}
-html body main section#projects#projects .card.feat>.shot .pv-ctl span{background:rgba(20,17,13,.82);padding:6px 9px;border-radius:999px;font-variant-numeric:tabular-nums}
+html body main section#projects#projects .card.feat>.shot .pv-ctl span{background:rgba(20,17,13,.82);padding:4px 7px;border-radius:999px;font-variant-numeric:tabular-nums}
 html body main section#projects#projects .card.feat>.shot.pvon:not(:hover):not(.pvpaused) .fs-btn:not(:focus-visible){opacity:0!important;pointer-events:none!important}
 html body main section#projects#projects .card.feat>.shot.pvon:hover .pv-ctl,html body main section#projects#projects .card.feat>.shot.pvon.pvpaused .pv-ctl,html body main section#projects#projects .card.feat>.shot .pv-ctl:focus-within{opacity:1;pointer-events:auto}
 html body main section#projects#projects .card.feat>.shot.pvon.pvpaused input.pv-seek{opacity:1!important;pointer-events:auto!important}
