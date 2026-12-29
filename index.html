@@ -1735,5 +1735,18 @@ html body main section#projects#projects#projects .card.card.feat.feat>.shot[dat
 html body main .feat .shot[data-video] video.pv{object-fit:cover!important;object-position:center bottom!important}
 html body main .feat .shot[data-video] video.pv:fullscreen{object-fit:contain!important;object-view-box:inset(38px 0 0 0)}
 </style>
+<style id="shot-frame-desktop">@media (min-width:769px){
+html body main section#projects .card.feat>.shot{border-radius:12px!important;overflow:hidden;isolation:isolate;border-color:rgba(20,17,13,.14)!important}
+html body main section#projects .card.feat>.shot>:is(img,video.pv:not(:fullscreen)){border-radius:0!important}
+html body main section#projects .card.feat>.shot .mcard{border-radius:11px!important}
+html body main section#projects .card.feat.pos>.shot{background:#f4f3f1!important}
+:root[data-theme="dark"] html body main section#projects .card.feat>.shot{border-color:rgba(255,255,255,.16)!important}
+:root[data-theme="dark"] html body main section#projects .card.feat>.shot:is([data-video="pos.mp4"],[data-video="goodtrade.mp4"])>:is(img.pos-shot,video.pv:not(:fullscreen)){filter:brightness(.86)!important}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) html body main section#projects .card.feat>.shot{border-color:rgba(255,255,255,.16)!important}
+:root:not([data-theme="light"]) html body main section#projects .card.feat>.shot:is([data-video="pos.mp4"],[data-video="goodtrade.mp4"])>:is(img.pos-shot,video.pv:not(:fullscreen)){filter:brightness(.86)!important}
+}
+}</style>
+<style id="shot-flat-desktop">@media (min-width:769px){html body main section#projects .card.feat>.shot,html body main section#projects .card.feat>.shot:hover:not(:has(.mcard.open)){box-shadow:none!important;transform:none!important}}</style>
 </body>
 </html>
